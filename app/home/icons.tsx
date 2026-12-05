@@ -1,4 +1,5 @@
 import {
+  Activity,
   BookOpen,
   Building2,
   CalendarCheck,
@@ -11,6 +12,7 @@ import {
   PawPrint,
   Server,
   ShieldCheck,
+  Workflow,
   type LucideIcon,
 } from "lucide-react";
 
@@ -30,6 +32,8 @@ export const CONTENT_ICONS: Record<string, LucideIcon> = {
   server: Server,
   factory: Factory,
   "graduation-cap": GraduationCap,
+  activity: Activity,
+  workflow: Workflow,
 };
 
 export function GitHubIcon({ className = "h-4 w-4" }: IconProps) {
